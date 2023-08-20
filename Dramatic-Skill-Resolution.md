@@ -1,3 +1,4 @@
+# Dramatic Skill Resolution
 A bomb is about to explode, a death trap must be disarmed, or a stela must be ripped from the earth before the High Lords detect its saboteurs. These
 are staples of cinematic action that might not be very fulfilling with just a skill test. Torg Eternity combines the skill tests your hero might use to
 escape these deadly situations with the Drama Deck to create great tension and drama.
