@@ -18,16 +18,15 @@ otherwise it probably wasn’t a “dramatic“ task.
 Some Dramatic Skill Resolutions might not have a hard time limit at all, but something else becomes harder or worse the longer it takes to complete. For
 example, hordes of gospog might attack, requiring the rest of the party to withstand the mob while one or two of them focus on the task.
 
-#### Skill Use as an Approved Action: 
-Whenever the hero doesn’t have the opportunity to gain a step, he can attempt the next test anyway, and it counts as an Approved Action if successful. Even if he can’t make true progress that round, success pushes him further toward the final goal.
+**Skill Use as an Approved Action:** Whenever the hero doesn’t have the opportunity to gain a step, he can attempt the next test anyway, and it counts as an Approved Action if successful. Even if he can’t make true progress that round, success pushes him further toward the final goal.
 
-### Last-Ditch Effort
+## Last-Ditch Effort
 If time’s about to run out, a desperate adventurer can declare a last-ditch effort. This is truly risky though—all the remaining actions must be completed in one round, even if they don’t appear on the card. Treat these as Multi-Actions with an additional −2 penalty to each to account for having
 to rush such an important and stressful series of tasks in short order.
 
 If the last-ditch effort fails and there is still time remaining, treat it as a failure during a Critical Problem (see below). Only one last-ditch effort may be attempted for a task—so make it count!
 
-## DILEMMAS
+# DILEMMAS
 The Dramatic Steps line has one other nasty surprise for our heroes—Dilemmas that make the task more difficult in place of steps on the card. Each Dilemma requires a test against the current step. If the test passes the step it is completed, but if it fails (or if no attempt is made) a consequence affects the rest of the task:
 
 * **Possible Setback:** Something happens that might make the hero back up a step. If she fails her test this round, she loses a step. If she was attempting step C, for example, she backs up and must repeat step B.
