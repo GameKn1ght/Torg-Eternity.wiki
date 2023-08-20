@@ -36,6 +36,7 @@ The character is trying to reconnect after the conflict is over. There will only
 
 So if the characters fails by 3, it will take her 4-5 minutes to reconnect. This will probably not be any real issue for her, but if a new conflict starts up in that time, then the PC will return to rolling every round to reconnect.
 
-![[Pasted image 20230819203304.png]]
+![image](https://github.com/GameKn1ght/Torg-Eternity/assets/38305774/8bfc943e-d56a-4a69-9583-95a97a21fc14)
+
 
 
