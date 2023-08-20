@@ -38,7 +38,7 @@ Here is what I came up with to address this "online" factor:
 
 > > b. And I LIKE that idea. :) So when players start to learn the basics of action-flow this will be the standard. A new player leader can be chosen each conflict…or the that night's session.
 
-> > _**c. As a reward for taking the role, the GM can offer a Possibility to the player's character.**_
+> > _**c. As a reward for taking the role, the GM can offer a Possibility to the player's character after each conflict.**_
 
 2. Players look over the card and look over the field of action. If villain's turn, Players are looking at what they might be able to interrupt them with, or determine if an "active defense" is in order (i.e. if Villains are UP) and otherwise wait and see what the bad guys do....working out ideas for what needs to be done on the Heroes turn. As GM, I will be busy rolling dice and sorting out results in the narrative.
 
