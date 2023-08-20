@@ -1,5 +1,3 @@
-# DRAMATIC SKILL RESOLUTION
-
 A bomb is about to explode, a death trap must be disarmed, or a stela must be ripped from the earth before the High Lords detect its saboteurs. These
 are staples of cinematic action that might not be very fulfilling with just a skill test. Torg Eternity combines the skill tests your hero might use to
 escape these deadly situations with the Drama Deck to create great tension and drama.
@@ -15,8 +13,7 @@ Characters can use combined actions to help with a task, or attempt multiple ste
 Failure may mean the bomb explodes, the cultists complete a ritual, or some other dire consequence as determined by the situation. But it should be dire—
 otherwise it probably wasn’t a “dramatic“ task.
 
-#### Timing & Failure: 
-A standard Dramatic Skill Resolution is five rounds. This is how long it should take most groups to complete all four steps given some intense card play and team work.
+**Timing & Failure: ** A standard Dramatic Skill Resolution is five rounds. This is how long it should take most groups to complete all four steps given some intense card play and team work.
 
 Some Dramatic Skill Resolutions might not have a hard time limit at all, but something else becomes harder or worse the longer it takes to complete. For
 example, hordes of gospog might attack, requiring the rest of the party to withstand the mob while one or two of them focus on the task.
